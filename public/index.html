@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HouXingYi · 一个人的造物实验室</title>
+    <meta
+      name="description"
+      content="我是 HouXingYi，一名前端开发者。在这里体验我和 AI 一起做的游戏、桌面工具和交互实验。"
+    />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body id="top">
+    <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="star" viewBox="0 0 40 40">
+        <path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="7" />
+      </symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path
+          stroke="none"
+          fill="currentColor"
+          d="M12 0a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.31-5.46-1.34-5.46-5.94 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.33 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.56 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18a4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.8 5.63-5.47 5.93.43.37.81 1.1.81 2.23v3.3c0 .32.21.69.83.57A12 12 0 0 0 12 0Z"
+        />
+      </symbol>
+    </svg>
+    <header class="wrap">
+      <a class="wordmark" href="#top"
+        ><img src="assets/mark.svg" width="36" height="36" alt="" />HouXingYi</a
+      >
+      <nav aria-label="主导航">
+        <a href="#works">作品</a><a href="#about">关于我</a>
+        <a class="github" href="https://github.com/HouXingYi" aria-label="在 GitHub 上查看 HouXingYi"
+          ><svg class="icon"><use href="#github" /></svg><span>GitHub</span
+          ><svg class="icon external"><use href="#arrow" /></svg
+        ></a>
+        <button class="theme" type="button" aria-label="切换夜间模式" aria-pressed="false">
+          <svg class="icon moon" viewBox="0 0 24 24">
+            <path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" />
+          </svg>
+          <svg class="icon sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="hero" aria-labelledby="welcome">
+        <div class="intro">
+          <div class="eyebrow"><span></span> HOUXINGYI'S WORKSHOP</div>
+          <h1 id="welcome">一个人的<br /><em>造物</em>实验室<span class="period">.</span></h1>
+          <p>你好，我是 HouXingYi，一名前端开发者。<br />每周试着和 AI 一起，做一件过去做不到的事。</p>
+          <a class="primary" href="#works"
+            >探索作品 <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></svg
+          ></a>
+        </div>
+        <div class="desk" role="group" aria-label="点选工作台上的物件查看作品">
+          <img
+            class="studio"
+            width="1536"
+            height="1024"
+            src="assets/studio.webp"
+            fetchpriority="high"
+            alt="工作台上摆着一台微笑的复古电脑、一枚待孵化的蛋和一本摊开的手稿"
+          />
+          <a class="pin screen" href="#anchor" aria-label="点电脑，了解 Re:Anchor"
+            ><span>Re:Anchor</span></a
+          >
+          <a class="pin egg" href="#hatch" aria-label="点孵化器，查看孵了个啥"><span>孵了个啥</span></a>
+          <a class="pin sketch" href="#studio" aria-label="点手稿，了解本站"><span>关于本站</span></a>
+          <div class="hint">
+            <svg aria-hidden="true" viewBox="0 0 64 29">
+              <path d="M1 26Q34 32 51 5m-14 3L52 3l-1 14" /></svg
+            >点点桌上的物件
+          </div>
+        </div>
+      </section>
+      <section id="works" aria-labelledby="selected">
+        <div class="section-head">
+          <h2 id="selected">
+            <svg class="asterisk"><use href="#star" /></svg>精选作品
+          </h2>
+          <span>SELECTED WORKS&nbsp; / &nbsp;03</span>
+        </div>
+        <div class="cards">
+          <a class="card" href="#hatch">
+            <div class="cover hatch-cover">
+              <span class="index">01 / GAME</span
+              ><img
+                width="460"
+                height="460"
+                src="assets/hatch.webp"
+                alt="从橙色斑点蛋壳里钻出来的翻盖鳄概念插画"
+              /><i>✦</i><i>✦</i>
+            </div>
+            <h3>
+              孵了个啥 <svg class="icon"><use href="#arrow" /></svg>
+            </h3>
+            <p>选两样熟悉的东西，孵一只没见过的奇兽。</p>
+          </a>
+          <a class="card" href="#anchor">
+            <div class="cover anchor-cover">
+              <span class="index">02 / TOOL</span>
+              <div class="browser" aria-hidden="true">
+                <div class="bar">● ● ●</div>
+                <div class="mini">
+                  <svg viewBox="0 0 80 80">
+                    <path
+                      d="M11 39h58M40 22v46M13 48c6 18 19 21 27 21s21-3 27-21M7 55l5-9 10 4M58 50l10-4 5 9"
+                    />
+                    <circle cx="40" cy="16" r="8" />
+                  </svg>
+                  <div></div>
+                </div>
+              </div>
+              <svg class="cursor" aria-hidden="true" viewBox="0 0 60 62">
+                <path
+                  d="M4 4 54 29 33 33 22 55Z"
+                  stroke="#fcfcff"
+                  stroke-width="4"
+                  stroke-linejoin="round"
+                  fill="#20284d"
+                />
+              </svg>
+            </div>
+            <h3>
+              Re:Anchor <svg class="icon"><use href="#arrow" /></svg>
+            </h3>
+            <p>亲手圈出分心的网页元素，给浏览划一道边界。</p>
+          </a>
+          <a class="card" href="#studio">
+            <div class="cover site-cover">
+              <span class="index">03 / WEB</span>
+              <div class="pad" aria-hidden="true">
+                <div class="paper">
+                  <img src="assets/mark.svg" alt="" width="72" height="72" />HouXingYi<span
+                    >WORKSHOP</span
+                  >
+                </div>
+              </div>
+            </div>
+            <h3>
+              造物实验室 <svg class="icon"><use href="#arrow" /></svg>
+            </h3>
+            <p>你正在逛的这间工作室，也是我的第三件作品。</p>
+          </a>
+        </div>
+      </section>
+      <section id="about" aria-labelledby="me">
+        <h2 id="me">
+          <svg class="asterisk"><use href="#star" /></svg>关于我
+        </h2>
+        <div>
+          <p>
+            我从写网页开始，后来和 AI 一起做了一款游戏，又钻进了浏览器内核。现在我想弄清楚，<strong
+              >一个人能把多大的想法做出来？</strong
+            >
+          </p>
+          <p>这里会留下每一次尝试的成品，以及那些让我改主意的瞬间。</p>
+          <a class="textlink" href="https://github.com/HouXingYi"
+            >访问我的 GitHub <svg class="icon"><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap"><span>© HouXingYi</span><a href="#top">回到顶部 ↑</a></footer>
+    <dialog aria-labelledby="project-title">
+      <div class="sheet">
+        <div class="sheet-head">
+          <small></small
+          ><button type="button" class="close" aria-label="关闭作品详情" autofocus>×</button>
+        </div>
+        <h2 id="project-title"></h2>
+        <article id="hatch-panel" hidden>
+          <p>
+            鳄鱼和手机放在一起，会孵出什么？在《孵了个啥》里，你可以试着配对、收集奇兽，再带着它们去岛上切磋。
+          </p>
+          <div class="recipe">
+            <img src="assets/hatch.webp" width="124" height="124" alt="翻盖鳄概念插画" />
+            <div>
+              <small>配方 01</small>
+              <h3>鳄鱼 × 手机</h3>
+              <strong>翻盖鳄</strong> · 来电请咬住
+            </div>
+          </div>
+          <p>每个组合都有预先设计好的答案。76 个配方，加上 4 个首领，组成了这本 80 只奇兽的图鉴。</p>
+          <small>作品介绍 · 概念插画 · 暂未开放网页版试玩</small>
+        </article>
+        <article id="anchor-panel" hidden>
+          <p>
+            想查一条资料，却被旁边的推荐内容吸引了？Re:Anchor
+            让你在桌面浏览器里选中一个区域，限制它的显示或交互。
+          </p>
+          <div class="demo">
+            <div class="demo-title">网页示意 <button class="block">屏蔽推荐</button></div>
+            <div class="sim">
+              <b>正在阅读</b>
+              <div id="rec">为你推荐</div>
+            </div>
+          </div>
+          <p>
+            这是一个本地交互示例，只会影响上面的示意图。完整桌面版支持点选元素、用自然语言调整目标和保存访问策略。
+          </p>
+          <a class="textlink" href="https://github.com/HouXingYi/re-anchor"
+            >查看项目源码 <svg class="icon"><use href="#arrow" /></svg
+          ></a>
+        </article>
+        <article id="studio-panel" hidden>
+          <p>
+            我把个人网站设计成了一张工作台。电脑对应浏览器，孵化器对应游戏，手稿则留给这间工作室本身。
+          </p>
+          <p>
+            网页版只用 HTML、CSS 和 JavaScript。插画由 AI
+            生成，物件上的按钮、作品详情和日夜切换都可以在本地使用。
+          </p>
+          <button type="button" class="switch">切换到夜间</button>
+          <a class="textlink" href="https://github.com/HouXingYi/website"
+            >查看本站源码 <svg class="icon"><use href="#arrow" /></svg
+          ></a>
+        </article>
+      </div>
+    </dialog>
+  </body>
+</html>

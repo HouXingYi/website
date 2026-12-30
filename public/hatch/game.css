@@ -1,0 +1,269 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+:root {
+  font-family: "Microsoft Yahei UI", "PingFang SC", sans-serif;
+  color: #123851;
+  font-size: 15px;
+  --sea: #007a80;
+  --navy: #123851;
+  --muted: #537285;
+  --paper: #fffefa;
+}
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at top left, #2b6476, transparent 72%), #0e2339;
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  height: 100dvh;
+  user-select: none;
+  overscroll-behavior: none;
+}
+main {
+  /* A host can add siblings to body. Size the game against the viewport
+     independently of any implicit grid rows those siblings create. */
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(96%, 1380px);
+  height: min(94%, 890px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(368px, 33vw, 438px);
+  background: var(--paper);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow:
+    0 22px 62px #021d3466,
+    0 0 0 3px #ffffff36;
+}
+#scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #8adfeb;
+  background-size: 100% 100%;
+  background-position: center;
+}
+#scene:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #18355840,
+    transparent 22%,
+    transparent 80%,
+    #102e4c66
+  );
+}
+#scene.lab {
+  background-image: url(art/lab.webp);
+}
+#scene.caldera {
+  background-image: url(art/caldera.webp);
+}
+#scene.eclipse {
+  background-image: url(art/eclipse.webp);
+}
+#scene.paper {
+  background: #fff;
+}
+#scene.paper:before {
+  background: none;
+}
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+#world {
+  touch-action: none;
+  pointer-events: auto;
+  cursor: grab;
+}
+#world:active {
+  cursor: grabbing;
+}
+header {
+  position: absolute;
+  inset: 18px 18px auto;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  pointer-events: none;
+}
+header > * {
+  pointer-events: auto;
+}
+button,
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 46px;
+  min-width: 46px;
+  padding: 0 15px;
+  border: 0;
+  font: inherit;
+  font-weight: 800;
+  color: var(--navy);
+  background: #e6f3f4;
+  border-radius: 16px;
+  white-space: nowrap;
+  touch-action: manipulation;
+  cursor: pointer;
+  transition:
+    transform 0.14s,
+    filter 0.14s;
+}
+button:active {
+  transform: scale(0.96);
+}
+button:disabled {
+  opacity: 0.52;
+  cursor: default;
+}
+button:focus-visible {
+  outline: 3px solid #1da4dd;
+}
+@media (hover: hover) {
+  button:enabled:hover {
+    filter: brightness(1.04);
+    transform: translateY(-2px);
+  }
+}
+header button,
+.pill {
+  background: #fffef5f5;
+  box-shadow:
+    0 3px 12px #16435922,
+    inset 0 -2px #18415a18;
+  border-radius: 25px;
+  font-size: 14px;
+}
+.pill {
+  cursor: inherit;
+}
+.push {
+  margin-left: auto;
+}
+svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.1;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+#hint {
+  position: absolute;
+  bottom: 5%;
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+}
+#hint b {
+  display: inline-block;
+  border-radius: 30px;
+  background: #09283dc9;
+  backdrop-filter: blur(9px);
+  padding: 10px 19px;
+  max-width: 94%;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+#controls {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(18px, 2.25vw, 35px);
+  background: linear-gradient(#fffefa 82%, #f0f8f5);
+  position: relative;
+  gap: 16px;
+  overflow: auto;
+}
+.brand {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  line-height: 1.35;
+  margin-bottom: 0;
+  color: #113950;
+  font-size: 22px;
+  font-weight: 1000;
+  letter-spacing: 0.035em;
+}
+.brand svg {
+  height: 51px;
+  width: 47px;
+}
+small,
+.label {
+  display: block;
+  color: var(--sea);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(24px, 2vw, 31px);
+  letter-spacing: -0.03em;
+  line-height: 1.27;
+  font-weight: 1000;
+}
+h2 {
+  font-size: 19px;
+}
+p {
+  color: var(--muted);
+  line-height: 1.63;
+  font-size: 14px;
+}
+.copy {
+  display: grid;
+  gap: 7px;
+}
+.fill {
+  margin-top: auto;
+}
+.row {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.row > * {
+  flex: 1;
+  padding-inline: 7px;
+}
+.stack {
+  display: grid;
+  gap: 11px;
+}
+.action {
+  background: linear-gradient(#ffdb6d, #ffbc37);
+  color: #422e23;
+  font-size: 18px;
+  min-height: 58px;
+  border-radius: 19px;
+  box-shadow:
+    inset 0 -4px #e89123,
+    0 5px 13px #ffc34333;
+}
+.sea,
+.selected {
+  color: white;
+  background: #007e80;
+  box-shadow: inset 0 -3px #0e636d;
+}

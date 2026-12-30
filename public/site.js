@@ -1,11 +1,9 @@
 const root = document.documentElement;
 const theme = document.querySelector('.theme');
-const toggle = document.querySelector('.switch');
 
 function applyTheme(dark) {
   root.classList.toggle('dark', dark);
   theme.setAttribute('aria-pressed', String(dark));
-  toggle.textContent = dark ? '切换到白天' : '切换到夜间';
 }
 function changeTheme() {
   const dark = !root.classList.contains('dark');
@@ -18,13 +16,11 @@ try {
   applyTheme(localStorage.getItem('workshop-theme') === 'night');
 } catch {}
 theme.addEventListener('click', changeTheme);
-toggle.addEventListener('click', changeTheme);
 
 const modal = document.querySelector('dialog');
 const projects = new Map([
   ['hatch', ['01 / GAME', '孵了个啥']],
   ['anchor', ['02 / TOOL', 'Re:Anchor']],
-  ['studio', ['03 / WEB', '造物实验室']],
 ]);
 const block = document.querySelector('.block');
 const rec = document.getElementById('rec');
@@ -59,7 +55,8 @@ function dismiss() {
     modal.close();
   }
 }
-for (const link of document.querySelectorAll('.card,.pin')) {
+for (const link of document.querySelectorAll('a[href^="#"]')) {
+  if (!projects.has(link.hash.slice(1))) continue;
   link.addEventListener('click', (e) => {
     if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button) return;
     e.preventDefault();

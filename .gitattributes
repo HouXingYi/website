@@ -1,1 +1,2 @@
 public/hatch/** -text
+public/chili.js -text -diff linguist-generated=true

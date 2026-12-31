@@ -288,10 +288,16 @@ footer {
   z-index: -1;
 }
 .figure:after {
-  left: 17%;
+  width: 54%;
+  left: 7%;
+  bottom: 0;
+  transform: none;
 }
 .figure:before {
-  left: 13%;
+  width: 82%;
+  left: 11%;
+  bottom: -2%;
+  transform: none;
 }
 .pad {
   appearance: none;
@@ -327,11 +333,13 @@ footer {
   pointer-events: none;
 }
 .pad img {
-  width: 100%;
+  width: 127%;
   position: absolute;
-  left: 0;
-  top: 0;
+  left: 50%;
+  top: 50%;
   z-index: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
 }
 .pad.live img {
   visibility: hidden;

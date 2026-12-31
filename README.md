@@ -5,7 +5,11 @@
 - [孵了个啥](https://houxingyi.pages.dev/hatch/) 在浏览器运行。进度保存在当前浏览器，清除站点数据会丢失进度。
 - [Re:Anchor](https://houxingyi.pages.dev/#demo) 在页面内模拟区域屏蔽和整页受限，不连接桌面端。背面的「查看源码」打开 [GitHub 仓库](https://github.com/HouXingYi/re-anchor)。
 
-首页的样式和交互分别在 `public/site.css` 和 `public/site.js`。`public/paper-ring.js` 绘制可拖动纸环，支持 WebGL 2 和 Canvas 2D。聚焦纸环后按 P 切换自动旋转。系统偏好减少动态效果时默认暂停。
+首页的样式和交互分别在 `public/site.css` 和 `public/site.js`。拖动机械小辣椒可以旋转，点击拆开或组装，点击 paprika 旁的红点可以充能。聚焦辣椒后按 P 切换自动运动。启用减少动态效果时默认静止。
+
+## 更新机械小辣椒
+
+源码在 `tools/chili/pep.js`。进入 `tools/chili` 目录，运行 `npm ci` 和 `npm run build`，把生成的 `public/chili.js` 与源码一起提交。发布时直接使用静态文件。Three.js 随脚本打包，浏览器无需请求外部 CDN。无 WebGL 2 时自动切换为 Canvas 2D 软件渲染。静态预览图为 `public/assets/chili.webp`。
 
 ## 本地预览
 

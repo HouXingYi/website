@@ -1,11 +1,11 @@
-# 一个人的造物实验室
+# paprika · AI 时代探索者
 
-[HouXingYi 的作品集](https://houxingyi.pages.dev/) 目前展示两件作品。
+[作品首页](https://houxingyi.pages.dev/)展示《孵了个啥》和 Re:Anchor。点卡片正面直接体验，点「详情」翻面。
 
-- [孵了个啥](https://houxingyi.pages.dev/hatch/) 可直接在浏览器里玩。点击首页孵化器或游戏卡片即可进入。进度保存在当前浏览器，清除站点数据会丢失进度。
-- [Re:Anchor](https://houxingyi.pages.dev/#anchor) 提供页面内的屏蔽交互演示。演示不会连接桌面软件或访问其他网页。
+- [孵了个啥](https://houxingyi.pages.dev/hatch/) 在浏览器运行。进度保存在当前浏览器，清除站点数据会丢失进度。
+- [Re:Anchor](https://houxingyi.pages.dev/#demo) 在页面内模拟区域屏蔽和整页受限，不连接桌面端。背面的「查看源码」打开 [GitHub 仓库](https://github.com/HouXingYi/re-anchor)。
 
-点击手稿可以了解作者。首页保存日夜主题偏好。工作台和翻盖鳄封面为 AI 生成的概念插画。
+首页的样式和交互分别在 `public/site.css` 和 `public/site.js`。`public/paper-ring.js` 绘制可拖动纸环，支持 WebGL 2 和 Canvas 2D。聚焦纸环后按 P 切换自动旋转。系统偏好减少动态效果时默认暂停。
 
 ## 本地预览
 
